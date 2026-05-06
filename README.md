@@ -4,6 +4,7 @@
 
 🔗 **Live App:** [finance-analyzer-loki.streamlit.app](https://finance-analyzer-loki.streamlit.app)
 
+🚀 Advanced App: [finance-analyzer-advanced-loki.streamlit.app](https://finance-analyzer-advanced-loki.streamlit.app)
 ---
 
 ## 📌 Problem Statement
